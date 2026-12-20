@@ -10,9 +10,8 @@ This repository only describes the bot. **The source code is not public.**
 
 - **Operator:** Minecraft account **Howiebert** – the applicant of the Hypixel developer application "SkyNet Bot".
 - **API key:** stored only on our own server, never shared, never part of any repository.
-- **Requests:** player data is only requested when a member runs a command, for linked members on a slow schedule,
-  or when an admin adds a guild to the community leaderboard by hand (one member every 2.5 seconds, at most 5 guilds
-  per day). There is no automatic collection of random players.
+- **Requests:** player data is only requested when a member runs a command or for linked members on a slow schedule.
+  There is no automatic collection of random players.
 - **Caching and limits:** all responses are cached and the bot respects Hypixel's rate limit headers.
 - **Endpoints used:** SkyBlock profiles, museum and garden, guild, and the public bazaar, auctions, items, skills,
   collections and election resources.
